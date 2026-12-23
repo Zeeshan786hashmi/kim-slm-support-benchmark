@@ -12,6 +12,7 @@ This project mirrors a Month 1 → Month 3 evaluation loop: fine-tuning an open-
 
 🏗️ System Architecture
 
+![System Architecture](./diagram.svg)
 
 
 📊 Benchmark Results
